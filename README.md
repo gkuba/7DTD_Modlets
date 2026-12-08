@@ -3,9 +3,9 @@ Modlets for 7 Days to Die
 
 ## Modlet Info:
 
-- KatalaSwiftwind Undead Legacy Extra Dyes - 14 extra dyes (Royal Purple, True Black, Deep Red and the Dracula theme colors). Each unlocks with the matching dye in Undead Legacy's research tree and is crafted at the tailor station. Install the ZZZ folder inside it; the ZZZ's are so it loads AFTER Undead Legacy. [Download on Nexus Mods](https://www.nexusmods.com/7daystodie/mods/14407).
+- KatalaSwiftwind Undead Legacy Extra Dyes - 14 extra dyes (Royal Purple, True Black, Deep Red and the Dracula theme colors). Each unlocks with the matching dye in Undead Legacy's research tree and is crafted at the tailor station. Install the ZZZ folder inside it; the ZZZ's are so it loads AFTER Undead Legacy. [Download the zip](https://github.com/gkuba/7DTD_Modlets/raw/main/KatalaSwiftwind%20Undead%20Legacy%20Extra%20Dyes/Release/KatalaSwiftwind_UL_Extra_Dyes-v1.0.zip) or [download on Nexus Mods](https://www.nexusmods.com/7daystodie/mods/14407).
 
-- KatalaSwiftwind Undead Legacy Tweaks - Raises the storage broadcast range from 10.5 to 20. Server only, players don't need it. Install the ZZZ folder inside it.
+- KatalaSwiftwind Undead Legacy Tweaks - Raises the storage broadcast range from 10.5 to 20. Server only, players don't need it. Install the ZZZ folder inside it. [Download the zip](https://github.com/gkuba/7DTD_Modlets/raw/main/KatalaSwiftwind%20Undead%20Legacy%20Tweaks/Release/KatalaSwiftwind_UL_Tweaks-v1.0.zip).
 
 #### Dyes:
 - KatalaSwiftwind_Extra_Dyes - Adds 3 new colors to the dye list, Royal Purple, True Black, Deep Red.
