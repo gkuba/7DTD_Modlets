@@ -1,0 +1,4 @@
+<KatalaSwiftwind>
+	<!-- Storage broadcast range for crafting. Undead Legacy default: 10.5 -->
+	<set xpath="//entity_class[@name='playerMale']//passive_effect[@name='CraftingBroadcastRange']/@value">20</set>
+</KatalaSwiftwind>

@@ -25,7 +25,7 @@ Researching one of Undead Legacy's dyes also unlocks the dyes listed next to it,
 The dyes fit armor, weapons, tools, vehicles and the drone.
 
 ## Install
-1. Copy this folder into the game's `Mods` folder, on both the server and each player's game.
+1. Copy the `ZZZ KatalaSwiftwind Undead Legacy Extra Dyes` folder into the game's `Mods` folder, on both the server and each player's game.
 2. Keep the folder name. The `ZZZ` makes it load after Undead Legacy.
 3. Don't install `KatalaSwiftwind_Extra_Dyes` or `KatalaSwiftwind_Dracula_Dyes` with it. They use the same dye names.
 

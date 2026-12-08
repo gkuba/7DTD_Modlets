@@ -1,0 +1,90 @@
+[center][size=5][color=#BD93F9][b]UNDEAD LEGACY EXTRA DYES[/b][/color][/size]
+[b]14 new colors for your gear![/b][/center]
+
+Adds 14 dyes to Undead Legacy: Royal Purple, True Black, Deep Red and the full Dracula theme palette, each with its own spray can icon.
+
+[color=#50FA7B][b]No new research to grind: research a dye color as usual and the matching extra dyes unlock with it![/b][/color]
+
+[size=4][color=#BD93F9][b]FEATURES[/b][/color][/size]
+
+[list]
+[*]14 dyes that fit armor, weapons, tools, vehicles and the drone.
+[*]Unlocked through Undead Legacy's own dye research, at no extra cost.
+[*]Crafted at the [color=#8BE9FD][b]Tailor Station[/b][/color].
+[*]XML and icons only.
+[/list]
+
+[size=4][color=#BD93F9][b]UNLOCKS AND RECIPES[/b][/color][/size]
+
+[color=#FF79C6][b]Red Dye research[/b][/color]
+[list]
+[*]Unlocks [color=#8BE9FD][b]Dracula Red, Deep Red[/b][/color]
+[*]Each costs 5 Paint, 10 Chrysanthemum
+[/list]
+
+[color=#FF79C6][b]Orange Dye research[/b][/color]
+[list]
+[*]Unlocks [color=#8BE9FD][b]Dracula Orange[/b][/color]
+[*]Each costs 5 Paint, 10 Chrysanthemum, 10 Goldenrod Flower
+[/list]
+
+[color=#FF79C6][b]Yellow Dye research[/b][/color]
+[list]
+[*]Unlocks [color=#8BE9FD][b]Dracula Yellow[/b][/color]
+[*]Each costs 5 Paint, 10 Goldenrod Flower
+[/list]
+
+[color=#FF79C6][b]Green Dye research[/b][/color]
+[list]
+[*]Unlocks [color=#8BE9FD][b]Dracula Green[/b][/color]
+[*]Each costs 5 Paint, 30 Plant Fibers
+[/list]
+
+[color=#FF79C6][b]Blue Dye research[/b][/color]
+[list]
+[*]Unlocks [color=#8BE9FD][b]Dracula Blue, Dracula Cyan[/b][/color]
+[*]Each costs 5 Paint, 10 Blueberries
+[/list]
+
+[color=#FF79C6][b]Purple Dye research[/b][/color]
+[list]
+[*]Unlocks [color=#8BE9FD][b]Dracula Purple, Royal Purple[/b][/color]
+[*]Each costs 5 Paint, 5 Chrysanthemum, 5 Blueberries
+[/list]
+
+[color=#FF79C6][b]Pink Dye research[/b][/color]
+[list]
+[*]Unlocks [color=#8BE9FD][b]Dracula Pink[/b][/color]
+[*]Each costs 5 Paint, 3 Chrysanthemum, 7 Cotton
+[/list]
+
+[color=#FF79C6][b]Black Dye research[/b][/color]
+[list]
+[*]Unlocks [color=#8BE9FD][b]Dracula Black, Dracula Grey, Dracula White, True Black[/b][/color]
+[*]Each costs 5 Paint, 5 Coal Powder
+[/list]
+
+[size=4][color=#BD93F9][b]REQUIREMENTS[/b][/color][/size]
+
+[list]
+[*]7 Days to Die [color=#8BE9FD][b]V2.6[/b][/color]
+[*][url=https://ul.subquake.com]Undead Legacy[/url] 2.7
+[/list]
+
+[size=4][color=#BD93F9][b]INSTALLATION[/b][/color][/size]
+
+[list=1]
+[*]Install Undead Legacy.
+[*]Extract the ZIP into your game's [color=#8BE9FD][b]Mods[/b][/color] folder.
+[*]Keep the folder name: the [color=#8BE9FD][b]ZZZ[/b][/color] makes it load after Undead Legacy.
+[*]On multiplayer, install it on the server and on each player's game.
+[/list]
+
+If you use my older Extra Dyes or Dracula Dyes modlets, remove them first. They use the same dye names.
+
+[size=4][color=#BD93F9][b]CREDITS[/b][/color][/size]
+
+Undead Legacy is by Subquake. The spray can icons are recolored from Undead Legacy's dye icons.
+Dracula color palette from the Dracula theme.
+
+[center][color=#50FA7B][b]Paint the apocalypse your way![/b][/color][/center]
