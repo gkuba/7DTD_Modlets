@@ -1,0 +1,130 @@
+<KatalaSwiftwind>
+	<append xpath="/item_modifiers">
+		<item_modifier name="Dye: Dracula Red" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaRed"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="255,85,85"/>
+				<property name="CustomIconTint" value="255,85,85"/>
+				<property name="CustomIconTintName" value="_red"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Deep Red" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDeepRed"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="100,0,0"/>
+				<property name="CustomIconTint" value="100,0,0"/>
+				<property name="CustomIconTintName" value="_red"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Orange" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaOrange"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="255,184,108"/>
+				<property name="CustomIconTint" value="255,184,108"/>
+				<property name="CustomIconTintName" value="_orange"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Yellow" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaYellow"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="241,250,140"/>
+				<property name="CustomIconTint" value="241,250,140"/>
+				<property name="CustomIconTintName" value="_yellow"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Green" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaGreen"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="80,250,123"/>
+				<property name="CustomIconTint" value="80,250,123"/>
+				<property name="CustomIconTintName" value="_green"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Blue" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaBlue"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="98,114,164"/>
+				<property name="CustomIconTint" value="98,114,164"/>
+				<property name="CustomIconTintName" value="_blue"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Cyan" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaCyan"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="139,233,253"/>
+				<property name="CustomIconTint" value="139,233,253"/>
+				<property name="CustomIconTintName" value="_blue"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Purple" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaPurple"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="189,147,249"/>
+				<property name="CustomIconTint" value="189,147,249"/>
+				<property name="CustomIconTintName" value="_purple"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Royal Purple" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeRoyalPurple"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="64,0,115"/>
+				<property name="CustomIconTint" value="64,0,115"/>
+				<property name="CustomIconTintName" value="_purple"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Pink" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaPink"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="255,121,198"/>
+				<property name="CustomIconTint" value="255,121,198"/>
+				<property name="CustomIconTintName" value="_pink"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Black" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaBlack"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="40,42,54"/>
+				<property name="CustomIconTint" value="40,42,54"/>
+				<property name="CustomIconTintName" value="_black"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Grey" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaGrey"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="68,71,90"/>
+				<property name="CustomIconTint" value="68,71,90"/>
+				<property name="CustomIconTintName" value="_black"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula White" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaWhite"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="248,248,242"/>
+				<property name="CustomIconTint" value="248,248,242"/>
+				<property name="CustomIconTintName" value="_white"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: True Black" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeTrueBlack"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="0,0,0"/>
+				<property name="CustomIconTint" value="0,0,0"/>
+				<property name="CustomIconTintName" value="_black"/>
+			</item_property_overrides>
+		</item_modifier>
+	</append>
+</KatalaSwiftwind>

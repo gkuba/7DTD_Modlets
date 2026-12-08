@@ -1,0 +1,13 @@
+<KatalaSwiftwind>
+	<append xpath="/item_modifiers">
+		<item_modifier name="JaWoodlePurple" installable_tags="canHaveCosmetic" modifier_tags="dye,JaWoodlePurple" type="attachment" cosmetic_install_chance=".02">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ulmResourceDyeJawoodlePurple"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="64,0,115"/>
+				<property name="CustomIconTint" value="64,0,115"/>
+				<property name="CustomIconTintName" value="_purple"/>
+			</item_property_overrides>
+		</item_modifier>
+	</append>
+</KatalaSwiftwind>

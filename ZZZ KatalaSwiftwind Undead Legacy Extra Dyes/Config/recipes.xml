@@ -1,0 +1,103 @@
+<KatalaSwiftwind>
+	<append xpath="/recipes">
+		<recipe name="Dye: Dracula Red" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceCropChrysanthemumPlant" count="10"/>
+		</recipe>
+		<recipe name="Dye: Deep Red" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceCropChrysanthemumPlant" count="10"/>
+		</recipe>
+		<recipe name="Dye: Dracula Orange" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceCropChrysanthemumPlant" count="10"/>
+			<ingredient name="resourceCropGoldenrodPlant" count="10"/>
+		</recipe>
+		<recipe name="Dye: Dracula Yellow" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceCropGoldenrodPlant" count="10"/>
+		</recipe>
+		<recipe name="Dye: Dracula Green" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceYuccaFibers" count="30"/>
+		</recipe>
+		<recipe name="Dye: Dracula Blue" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="foodCropBlueberries" count="10"/>
+		</recipe>
+		<recipe name="Dye: Dracula Cyan" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="foodCropBlueberries" count="10"/>
+		</recipe>
+		<recipe name="Dye: Dracula Purple" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceCropChrysanthemumPlant" count="5"/>
+			<ingredient name="foodCropBlueberries" count="5"/>
+		</recipe>
+		<recipe name="Dye: Royal Purple" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceCropChrysanthemumPlant" count="5"/>
+			<ingredient name="foodCropBlueberries" count="5"/>
+		</recipe>
+		<recipe name="Dye: Dracula Pink" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceCropChrysanthemumPlant" count="3"/>
+			<ingredient name="resourceCropCottonPlant" count="7"/>
+		</recipe>
+		<recipe name="Dye: Dracula Black" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="ulmResourceCoalPowder" count="5"/>
+		</recipe>
+		<recipe name="Dye: Dracula Grey" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="ulmResourceCoalPowder" count="5"/>
+		</recipe>
+		<recipe name="Dye: Dracula White" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="ulmResourceCoalPowder" count="5"/>
+		</recipe>
+		<recipe name="Dye: True Black" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="ulmResourceCoalPowder" count="5"/>
+		</recipe>
+	</append>
+
+	<append xpath="/recipes/research[@name='modDyeRed']">
+		<unlocks name="modDyeRed"/>
+		<unlocks name="Dye: Dracula Red"/>
+		<unlocks name="Dye: Deep Red"/>
+	</append>
+	<append xpath="/recipes/research[@name='modDyeOrange']">
+		<unlocks name="modDyeOrange"/>
+		<unlocks name="Dye: Dracula Orange"/>
+	</append>
+	<append xpath="/recipes/research[@name='modDyeYellow']">
+		<unlocks name="modDyeYellow"/>
+		<unlocks name="Dye: Dracula Yellow"/>
+	</append>
+	<append xpath="/recipes/research[@name='modDyeGreen']">
+		<unlocks name="modDyeGreen"/>
+		<unlocks name="Dye: Dracula Green"/>
+	</append>
+	<append xpath="/recipes/research[@name='modDyeBlue']">
+		<unlocks name="modDyeBlue"/>
+		<unlocks name="Dye: Dracula Blue"/>
+		<unlocks name="Dye: Dracula Cyan"/>
+	</append>
+	<append xpath="/recipes/research[@name='modDyePurple']">
+		<unlocks name="modDyePurple"/>
+		<unlocks name="Dye: Dracula Purple"/>
+		<unlocks name="Dye: Royal Purple"/>
+	</append>
+	<append xpath="/recipes/research[@name='modDyePink']">
+		<unlocks name="modDyePink"/>
+		<unlocks name="Dye: Dracula Pink"/>
+	</append>
+	<append xpath="/recipes/research[@name='modDyeBlack']">
+		<unlocks name="modDyeBlack"/>
+		<unlocks name="Dye: Dracula Black"/>
+		<unlocks name="Dye: Dracula Grey"/>
+		<unlocks name="Dye: Dracula White"/>
+		<unlocks name="Dye: True Black"/>
+	</append>
+</KatalaSwiftwind>
