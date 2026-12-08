@@ -3,7 +3,7 @@ Modlets for 7 Days to Die
 
 ## Modlet Info:
 
-- ZZZ KatalaSwiftwind Undead Legacy Extra Dyes - 14 extra dyes (Royal Purple, True Black, Deep Red and the Dracula theme colors). Each unlocks with the matching dye in Undead Legacy's research tree and is crafted at the tailor station. The ZZZ's are so it loads AFTER Undead Legacy.
+- ZZZ KatalaSwiftwind Undead Legacy Extra Dyes - 14 extra dyes (Royal Purple, True Black, Deep Red and the Dracula theme colors). Each unlocks with the matching dye in Undead Legacy's research tree and is crafted at the tailor station. The ZZZ's are so it loads AFTER Undead Legacy. [Download on Nexus Mods](https://www.nexusmods.com/7daystodie/mods/14407).
 
 #### Dyes:
 - KatalaSwiftwind_Extra_Dyes - Adds 3 new colors to the dye list, Royal Purple, True Black, Deep Red.

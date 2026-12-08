@@ -4,6 +4,8 @@ Adds 14 dyes to Undead Legacy: Royal Purple, True Black, Deep Red and the Dracul
 
 Made for 7 Days to Die V2.6 with Undead Legacy 2.7.
 
+[Download on Nexus Mods](https://www.nexusmods.com/7daystodie/mods/14407)
+
 ![Preview of all 14 dyes, grouped by the research that unlocks them](preview.png)
 
 ## Unlocking and crafting
