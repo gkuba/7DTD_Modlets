@@ -1,0 +1,8 @@
+<KatalaSwiftwind>
+	<!-- Better wood processing: the Carpenter (tier 1) turns a log into 2 planks; powered Sawmill makes 4 planks per log at tier 1, 7 at tier 2 and 10 at tier 3 (base 4, +3 and +6 from the tier bonus).
+	     Every plank recipe takes 2 seconds. -->
+	<setattribute xpath="/recipes/recipe[@name='ulmResourcePlank' and @area='ulmStationCarpenter_1' and ingredient[@name='ulmResourceLumber']]" name="count">2</setattribute>
+	<set xpath="/recipes/recipe[@name='ulmResourcePlank' and @area='ulmStationSawbench_1Powered']/@count">4</set>
+	<set xpath="/recipes/recipe[@name='ulmResourcePlank' and @area='ulmStationSawbench_1Powered']/effect_group/passive_effect[@name='CraftingOutputCount']/@value">3,6</set>
+	<set xpath="/recipes/recipe[@name='ulmResourcePlank']/@time">2</set>
+</KatalaSwiftwind>

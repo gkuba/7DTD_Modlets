@@ -1,0 +1,239 @@
+<KatalaSwiftwind>
+	<!-- Equipment balance: which mods fit where and which mods block each other.
+	     Two mods block each other when they share a modifier tag. -->
+
+	<!-- Rad Remover gets its own tag, so it can sit next to The Hunter (and Exotic Alloy) on the same weapon.
+	     Undead Legacy gives all three the shared tag specialDamage. -->
+	<setattribute xpath="/item_modifiers/item_modifier[@name='modGunMeleeRadRemover']" name="modifier_tags">kswRadRemover</setattribute>
+
+	<!-- Thermal mods fit thermal clothing only (not combat armour, not backpacks).
+	     One Cooling Mesh and one Insulated Liner can be fitted together; the liner grades share one tag, so two liners cannot. -->
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorCoolingMesh' or starts-with(@name,'modArmorCoolingMesh')]" name="installable_tags">kswThermalCarrier</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorCoolingMesh' or starts-with(@name,'modArmorCoolingMesh')]" name="modifier_tags">kswCoolingMesh</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorInsulatedLiner' or starts-with(@name,'modArmorInsulatedLiner')]" name="installable_tags">kswThermalCarrier</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorInsulatedLiner' or starts-with(@name,'modArmorInsulatedLiner')]" name="modifier_tags">kswInsulatedLiner</setattribute>
+
+	<!-- Simple and Cargo pockets (ulmModArmorPocketT1/T2) get their own upgrade cost lists (see recipes.xml)
+	     instead of sharing the military pockets' lists. -->
+	<set xpath="/item_modifiers/item_modifier[@name='ulmModArmorPocketT1']/property[@name='MaintenanceGroup']/@value">kswMG_PocketSimple1</set>
+	<set xpath="/item_modifiers/item_modifier[@name='ulmModArmorPocketT2']/property[@name='MaintenanceGroup']/@value">kswMG_PocketSimple2</set>
+
+	<!-- Military Quintuple Pockets: the step after the quad pockets. Own tag carryweight7, so it can sit next to
+	     the other pocket types (carryweight1 to 6); two quintuple pockets cannot. -->
+	<append xpath="/item_modifiers">
+		<item_modifier name="kswModPocketQuintuple" installable_tags="armorChest,armorBackpack,armorBelt" modifier_tags="carryweight7" blocked_tags="noMods" type="attachment">
+			<property name="Extends" value="modGeneralMaster" />
+			<property name="CustomIcon" value="modArmorQuadStoragePocket" />
+			<property name="Group" value="ModsArmor,Mods,Tool/Weapon Mods" />
+			<property name="DisplayType" value="modCarryCapacity" />
+			<property name="Material" value="matLeather" />
+			<property name="EconomicValue" value="250" />
+			<property name="CarryWeight" value="0.2" />
+			<property name="MaintenanceGroup" value="MG_PocketMod4" />
+			<property name="SoundPickup" value="mod_grab" />
+			<property name="SoundPlace" value="mod_place" />
+			<effect_group>
+				<passive_effect name="CargoCapacity" operation="base_add" value="40,50" tier="1,90" />
+			</effect_group>
+		</item_modifier>
+	</append>
+
+	<!-- Armour mod boxes: each of the 66 Undead Legacy boxes gets its own tag in place of the shared modArmorAffix.
+	     Different boxes can now be fitted together; two copies of the same box still cannot. -->
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHelmetMaster']" name="modifier_tags">kswBox_ulmModArmorHelmetMaster</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHelmetResistStun']" name="modifier_tags">kswBox_ulmModArmorHelmetResistStun</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHelmetFoodWaterLoss']" name="modifier_tags">kswBox_ulmModArmorHelmetFoodWaterLoss</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHelmetDamageSneak']" name="modifier_tags">kswBox_ulmModArmorHelmetDamageSneak</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHelmetBarteringAll']" name="modifier_tags">kswBox_ulmModArmorHelmetBarteringAll</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHelmetBarteringBuying']" name="modifier_tags">kswBox_ulmModArmorHelmetBarteringBuying</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHelmetBarteringGunsAmmo']" name="modifier_tags">kswBox_ulmModArmorHelmetBarteringGunsAmmo</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHelmetBarteringFitness']" name="modifier_tags">kswBox_ulmModArmorHelmetBarteringFitness</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHelmetLootStage']" name="modifier_tags">kswBox_ulmModArmorHelmetLootStage</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHelmetExpAll']" name="modifier_tags">kswBox_ulmModArmorHelmetExpAll</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHelmetExpMining']" name="modifier_tags">kswBox_ulmModArmorHelmetExpMining</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHelmetExpSalvaging']" name="modifier_tags">kswBox_ulmModArmorHelmetExpSalvaging</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHelmetHarvestCountMining']" name="modifier_tags">kswBox_ulmModArmorHelmetHarvestCountMining</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHelmetHarvestCountWood']" name="modifier_tags">kswBox_ulmModArmorHelmetHarvestCountWood</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHelmetLootProbSeeds']" name="modifier_tags">kswBox_ulmModArmorHelmetLootProbSeeds</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorOutfitMaster']" name="modifier_tags">kswBox_ulmModArmorOutfitMaster</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorOutfitCritHeal']" name="modifier_tags">kswBox_ulmModArmorOutfitCritHeal</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorOutfitSneakBoost']" name="modifier_tags">kswBox_ulmModArmorOutfitSneakBoost</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorOutfitMaxHealth']" name="modifier_tags">kswBox_ulmModArmorOutfitMaxHealth</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorOutfitMaxFoodWater']" name="modifier_tags">kswBox_ulmModArmorOutfitMaxFoodWater</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorOutfitCritHealing']" name="modifier_tags">kswBox_ulmModArmorOutfitCritHealing</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorOutfitResistCritDamage']" name="modifier_tags">kswBox_ulmModArmorOutfitResistCritDamage</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorOutfitResistPhysicalDamage']" name="modifier_tags">kswBox_ulmModArmorOutfitResistPhysicalDamage</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorOutfitActionSkillExp']" name="modifier_tags">kswBox_ulmModArmorOutfitActionSkillExp</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorOutfitActionSkillDoubleChance']" name="modifier_tags">kswBox_ulmModArmorOutfitActionSkillDoubleChance</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorOutfitCarryLimit']" name="modifier_tags">kswBox_ulmModArmorOutfitCarryLimit</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorOutfitForager']" name="modifier_tags">kswBox_ulmModArmorOutfitForager</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorOutfitStaminaLossMining']" name="modifier_tags">kswBox_ulmModArmorOutfitStaminaLossMining</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorHandsMaster']" name="modifier_tags">kswBox_ulmModArmorHandsMaster</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesAttackSpeedBlades']" name="modifier_tags">kswBox_ulmModArmorGlovesAttackSpeedBlades</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesAttackSpeedArchery']" name="modifier_tags">kswBox_ulmModArmorGlovesAttackSpeedArchery</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageWeapons']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageWeapons</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageMelee']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageMelee</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageBlade']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageBlade</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageBlunt']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageBlunt</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamagePolearm']" name="modifier_tags">kswBox_ulmModArmorGlovesDamagePolearm</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageBatons']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageBatons</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageAxes']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageAxes</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageRanged']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageRanged</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageRadiated']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageRadiated</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageUndead']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageUndead</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageArchery']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageArchery</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageBows']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageBows</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageCrossbows']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageCrossbows</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamagePistols']" name="modifier_tags">kswBox_ulmModArmorGlovesDamagePistols</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageRevolvers']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageRevolvers</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageRifles']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageRifles</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageMachineGuns']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageMachineGuns</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageSniperRifles']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageSniperRifles</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageSMG']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageSMG</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageShotguns']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageShotguns</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageLaunchers']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageLaunchers</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageGrenades']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageGrenades</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageMining']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageMining</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesDamageDigging']" name="modifier_tags">kswBox_ulmModArmorGlovesDamageDigging</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesLockpicking']" name="modifier_tags">kswBox_ulmModArmorGlovesLockpicking</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorGlovesHarvestCountSalvage']" name="modifier_tags">kswBox_ulmModArmorGlovesHarvestCountSalvage</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorFeetMaster']" name="modifier_tags">kswBox_ulmModArmorFeetMaster</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorBootsRunSpeed']" name="modifier_tags">kswBox_ulmModArmorBootsRunSpeed</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorBootsDamageTakenFall']" name="modifier_tags">kswBox_ulmModArmorBootsDamageTakenFall</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorBootsSneakSprintNoise']" name="modifier_tags">kswBox_ulmModArmorBootsSneakSprintNoise</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorBootsStaminaLossMelee']" name="modifier_tags">kswBox_ulmModArmorBootsStaminaLossMelee</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorBootsStaminaLossSalvage']" name="modifier_tags">kswBox_ulmModArmorBootsStaminaLossSalvage</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorBootsStaminaLossRunning']" name="modifier_tags">kswBox_ulmModArmorBootsStaminaLossRunning</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorBootsCritHealing']" name="modifier_tags">kswBox_ulmModArmorBootsCritHealing</setattribute>
+	<setattribute xpath="/item_modifiers/item_modifier[@name='ulmModArmorMaxStamina']" name="modifier_tags">kswBox_ulmModArmorMaxStamina</setattribute>
+
+	<!-- Extra dyes: 14 extra dyes (Dracula theme colours, Royal Purple, True Black, Deep Red) -->
+	<append xpath="/item_modifiers">
+		<item_modifier name="Dye: Dracula Red" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaRed"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="255,85,85"/>
+				<property name="CustomIconTint" value="255,85,85"/>
+				<property name="CustomIconTintName" value="_red"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Deep Red" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDeepRed"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="100,0,0"/>
+				<property name="CustomIconTint" value="100,0,0"/>
+				<property name="CustomIconTintName" value="_red"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Orange" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaOrange"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="255,184,108"/>
+				<property name="CustomIconTint" value="255,184,108"/>
+				<property name="CustomIconTintName" value="_orange"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Yellow" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaYellow"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="241,250,140"/>
+				<property name="CustomIconTint" value="241,250,140"/>
+				<property name="CustomIconTintName" value="_yellow"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Green" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaGreen"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="80,250,123"/>
+				<property name="CustomIconTint" value="80,250,123"/>
+				<property name="CustomIconTintName" value="_green"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Blue" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaBlue"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="98,114,164"/>
+				<property name="CustomIconTint" value="98,114,164"/>
+				<property name="CustomIconTintName" value="_blue"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Cyan" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaCyan"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="139,233,253"/>
+				<property name="CustomIconTint" value="139,233,253"/>
+				<property name="CustomIconTintName" value="_blue"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Purple" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaPurple"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="189,147,249"/>
+				<property name="CustomIconTint" value="189,147,249"/>
+				<property name="CustomIconTintName" value="_purple"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Royal Purple" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeRoyalPurple"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="64,0,115"/>
+				<property name="CustomIconTint" value="64,0,115"/>
+				<property name="CustomIconTintName" value="_purple"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Pink" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaPink"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="255,121,198"/>
+				<property name="CustomIconTint" value="255,121,198"/>
+				<property name="CustomIconTintName" value="_pink"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Black" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaBlack"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="40,42,54"/>
+				<property name="CustomIconTint" value="40,42,54"/>
+				<property name="CustomIconTintName" value="_black"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula Grey" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaGrey"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="68,71,90"/>
+				<property name="CustomIconTint" value="68,71,90"/>
+				<property name="CustomIconTintName" value="_black"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: Dracula White" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeDraculaWhite"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="248,248,242"/>
+				<property name="CustomIconTint" value="248,248,242"/>
+				<property name="CustomIconTintName" value="_white"/>
+			</item_property_overrides>
+		</item_modifier>
+		<item_modifier name="Dye: True Black" installable_tags="weapon,tool,vehicle,drone,canHaveCosmetic" modifier_tags="dye" type="attachment" cosmetic_install_chance=".2">
+			<property name="Extends" value="modDyeWhite"/>
+			<property name="CustomIcon" value="ksDyeTrueBlack"/>
+			<item_property_overrides name="*">
+				<property name="TintColor" value="0,0,0"/>
+				<property name="CustomIconTint" value="0,0,0"/>
+				<property name="CustomIconTintName" value="_black"/>
+			</item_property_overrides>
+		</item_modifier>
+	</append>
+</KatalaSwiftwind>

@@ -1,4 +1,18 @@
 <KatalaSwiftwind>
-	<!-- Storage broadcast range for crafting. Undead Legacy default: 10.5 -->
-	<set xpath="//entity_class[@name='playerMale']//passive_effect[@name='CraftingBroadcastRange']/@value">20</set>
+	<!--
+		Storage broadcast range for crafting: how far from a workstation your crafting can pull items from storage.
+		To change it, edit the number below (in blocks).
+		Undead Legacy default: 10.5
+		This mod: 15
+		The Broadcast Radio belt mod adds on top of this number: +1 blocks at quality 1 up to +9 blocks at quality 90.
+		With 15 that makes 16 to 24. With the Undead Legacy default of 10.5 it would be 11.5 to 19.5.
+	-->
+	<set xpath="//entity_class[@name='playerMale']//passive_effect[@name='CraftingBroadcastRange']/@value">15</set>
+
+	<!-- All craft times -50%. playerFemale inherits playerMale's effect groups, so add it to playerMale only (both would stack to -100%). -->
+	<append xpath="/entity_classes/entity_class[@name='playerMale']">
+		<effect_group name="KatalaSwiftwind Craft Time">
+			<passive_effect name="CraftingTime" operation="perc_add" value="-0.5"/>
+		</effect_group>
+	</append>
 </KatalaSwiftwind>

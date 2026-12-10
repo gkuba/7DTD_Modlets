@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- KatalaSwiftwind Undead Legacy Tweaks: settings for the server-side features.
+     Edit, save and restart the server. true = on, false = off. -->
+<Settings>
+	<!-- Fuel stations (forge, furnace, kiln, chemistry station...) that have nothing to do go out on their own.
+	     Electric stations are never touched. A station a player has open is never touched. -->
+	<FuelSaver
+		enabled="true"
+		delaySeconds="30"
+		includeCampfires="false"
+		turnOffWhenOutputFull="false"
+		logging="false">
+		<!-- Block names that must never be turned off. One line per block, for example: -->
+		<!-- <Exclude name="forge" /> -->
+	</FuelSaver>
+
+	<!-- Researched Undead Legacy nodes are shared between members of a party when every member
+	     is a mutual ally of every other member. -->
+	<SharedResearch
+		enabled="true"
+		checkIntervalSeconds="5"
+		restoreFromHistory="true"
+		logging="true" />
+
+	<!-- Clear quests that stall because the last room's sleepers never spawn: the room is woken after a wait, per POI difficulty tier
+	     (waits are in ClearQuestFix.xml, same folder; the console command "cqf reload" re-reads it without a restart). -->
+	<ClearQuestFix enabled="true" />
+</Settings>

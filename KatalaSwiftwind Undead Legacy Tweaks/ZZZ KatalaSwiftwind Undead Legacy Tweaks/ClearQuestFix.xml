@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  Clear Quest Fix - settings
+
+  Read when the mod loads and again on the console command "cqf reload". Anything missing
+  from this file keeps the mod's built-in default, which is the value shown here, so you can
+  delete lines you do not care about. A value that is not a number is reported in the log
+  and ignored.
+
+  All waits are in real seconds and only count while one of the quest's own players is
+  inside the building. Time spent outside neither counts nor resets the clock.
+
+  Tiers are the POI's difficulty tier, 1 to 6 (tier 6 covers anything above 5).
+-->
+<ClearQuestFix>
+
+	<!-- How long the last room of a clear quest may sit untriggered, with a player inside,
+	     before the mod wakes it so its sleepers spawn. The player still has to kill them. -->
+	<TriggerAfter tier1="180" tier2="180" tier3="240" tier4="300" tier5="360" tier6="360" />
+
+	<!-- How long after that a room that was woken and still produced nothing that exists
+	     may be marked cleared. This is the only thing here that can shorten a quest, and it
+	     only fires when there is genuinely nothing to kill. -->
+	<ClearAfter tier1="240" tier2="240" tier3="360" tier4="480" tier5="600" tier6="600" />
+
+	<!-- Seconds between scans of the watched POIs. Nothing here needs to be quick. -->
+	<ScanEverySeconds value="5" />
+
+	<!-- Log every scan's findings, not only the actions. Noisy; for chasing a problem. -->
+	<Verbose value="false" />
+
+</ClearQuestFix>

@@ -1,0 +1,47 @@
+<KatalaSwiftwind>
+	<!-- Continues Undead Legacy's level bonus (0.5 health and stamina per level, up to level 100) from level 101 to 200. -->
+	<append xpath="//buff[@name='buffStatusCheck01']">
+		<effect_group name="KatalaSwiftwind Stat Bonuses Level 101 to 200">
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="$KsExtraLevelBonus" operation="set" value="@$LastPlayerLevel"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="$KsExtraLevelBonus" operation="add" value="-100"/>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="$KsExtraLevelBonus" operation="set" value="0">
+				<requirement name="PlayerLevel" operation="LTE" value="100"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="$KsExtraLevelBonus" operation="set" value="100">
+				<requirement name="PlayerLevel" operation="GT" value="200"/>
+			</triggered_effect>
+			<triggered_effect trigger="onSelfBuffUpdate" action="ModifyCVar" cvar="$KsExtraLevelBonus" operation="multiply" value="0.5"/>
+			<passive_effect name="HealthMax" operation="base_add" value="@$KsExtraLevelBonus"/>
+			<passive_effect name="StaminaMax" operation="base_add" value="@$KsExtraLevelBonus"/>
+		</effect_group>
+	</append>
+
+	<!-- Charismatic Nature nodes also buff you, not only allies in range (setup after "UL Self-Buffs" by Wolfnacht, Nexus 13644).
+	     Regen, damage, resistance and loot are effect groups gated by the skill level. The +5 attributes node is in QoL Expanded (needs code). -->
+	<append xpath="//buff[@name='buffStatusCheck01']">
+		<effect_group name="KatalaSwiftwind Charisma Regen self">
+			<requirement name="ProgressionLevel" progression_name="skillTreeCharismaRegen" operation="GTE" value="1"/>
+			<requirement name="StatComparePercCurrentToMax" stat="health" operation="LT" value=".985"/>
+			<requirement name="NotHasBuff" buff="buffStatusHungry03"/>
+			<requirement name="NotHasBuff" buff="buffStatusThirsty03"/>
+			<passive_effect name="HealthChangeOT" operation="base_add" value=".5"/>
+		</effect_group>
+		<effect_group name="KatalaSwiftwind Charisma Damage self">
+			<requirement name="ProgressionLevel" progression_name="skillTreeCharismaDamage" operation="GTE" value="1"/>
+			<passive_effect name="EntityDamage" operation="perc_add" value=".2"/>
+			<passive_effect name="BlockDamage" operation="perc_add" value=".2" tags="melee"/>
+		</effect_group>
+		<effect_group name="KatalaSwiftwind Charisma Resistance self">
+			<requirement name="ProgressionLevel" progression_name="skillTreeCharismaResistance" operation="GTE" value="1"/>
+			<passive_effect name="GeneralDamageResist" operation="base_add" value=".1"/>
+		</effect_group>
+		<effect_group name="KatalaSwiftwind Charisma Loot 1 self">
+			<requirement name="ProgressionLevel" progression_name="skillTreeCharismaLoot" operation="Equals" value="1"/>
+			<passive_effect name="LootStage" operation="perc_add" value=".1"/>
+		</effect_group>
+		<effect_group name="KatalaSwiftwind Charisma Loot 2 self">
+			<requirement name="ProgressionLevel" progression_name="skillTreeCharismaLoot" operation="Equals" value="2"/>
+			<passive_effect name="LootStage" operation="perc_add" value=".2"/>
+		</effect_group>
+	</append>
+</KatalaSwiftwind>

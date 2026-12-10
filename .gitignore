@@ -1,1 +1,5 @@
 Drafts/
+obj/
+bin/
+Logs/
+*.pdb

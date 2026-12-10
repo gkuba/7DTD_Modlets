@@ -1,0 +1,44 @@
+<KatalaSwiftwind>
+	<!--
+		Vehicle cargo capacity: how much weight a vehicle's storage can hold.
+		The number below is added as a percentage of each vehicle's own capacity.
+		1 = +100% (double), 0.5 = +50%, 2 = +200% (triple).
+		Undead Legacy default: 0 (no change). This mod: 0.5.
+		The percentage applies to the total, so the bonus from cargo mods is raised too.
+	-->
+	<append xpath="//item/effect_group[passive_effect[@name='VehicleCargoCapacity'][@operation='base_set'][not(@tags)]]">
+		<passive_effect name="VehicleCargoCapacity" operation="perc_add" value="0.5" />
+	</append>
+	<!--
+		Night vision goggles: Undead Legacy gives the goggles a LightValue of 0.4, which counts as light on the player and makes the player easier to spot.
+		This sets it to 0 so wearing and using them no longer costs stealth. The goggles' own light and screen effect are not touched.
+		To put it back, delete this block (or set the value to .4).
+	-->
+	<set xpath="/items/item[@name='ulmArmorNightVision']/property[@name='LightValue']/@value">0</set>
+	<!--
+		Charge scales with quality. These items had one fixed charge at every quality; now it rises from the lowest quality (H, tier 1) to the highest (S, tier 90).
+		The two numbers are charge at quality 1 and charge at quality 90, and the game fills in the values between.
+		Flashlight and Miner Helmet: 500 to 1000 (500 is the old fixed value, now the charge at the lowest quality).
+		Energy weapons (stun batons, electro blades, Hector's Wrath): 50 to 100 (50 is the old fixed value, now the charge at the lowest quality). Their +20% bonus still applies on top.
+		Quality letters: H 1-10, G 11-20, F 21-30, E 31-40, D 41-50, C 51-60, B 61-70, A 71-80, S 81-90.
+		The night vision goggles and the helmet lamps keep their own charge: the goggles have no quality, and the helmet lamps already scale.
+	-->
+	<set xpath="/items/item[@name='meleeToolFlashlight02']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']/@value">500,1000</set>
+	<setattribute xpath="/items/item[@name='meleeToolFlashlight02']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']" name="tier">1,90</setattribute>
+	<set xpath="/items/item[@name='armorMinerHelmet']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']/@value">500,1000</set>
+	<setattribute xpath="/items/item[@name='armorMinerHelmet']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']" name="tier">1,90</setattribute>
+	<set xpath="/items/item[@name='meleeWpnBatonT2StunBaton']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']/@value">50,100</set>
+	<setattribute xpath="/items/item[@name='meleeWpnBatonT2StunBaton']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']" name="tier">1,90</setattribute>
+	<set xpath="/items/item[@name='ulmMeleeBatonStunArcFlow']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']/@value">50,100</set>
+	<setattribute xpath="/items/item[@name='ulmMeleeBatonStunArcFlow']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']" name="tier">1,90</setattribute>
+	<set xpath="/items/item[@name='ulmMeleeBatonStunClub']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']/@value">50,100</set>
+	<setattribute xpath="/items/item[@name='ulmMeleeBatonStunClub']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']" name="tier">1,90</setattribute>
+	<set xpath="/items/item[@name='ulmMeleeBladeElectro']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']/@value">50,100</set>
+	<setattribute xpath="/items/item[@name='ulmMeleeBladeElectro']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']" name="tier">1,90</setattribute>
+	<set xpath="/items/item[@name='ulmMeleeBladeElectroSaber']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']/@value">50,100</set>
+	<setattribute xpath="/items/item[@name='ulmMeleeBladeElectroSaber']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']" name="tier">1,90</setattribute>
+	<set xpath="/items/item[@name='ulmMeleeSledgeHectorsWrath']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']/@value">50,100</set>
+	<setattribute xpath="/items/item[@name='ulmMeleeSledgeHectorsWrath']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']" name="tier">1,90</setattribute>
+	<!-- Animal Hide carries at 0.10 instead of 1.00 (forge Weight untouched). -->
+	<set xpath="/items/item[@name='ulmResourceHide']/property[@name='CarryWeight']/@value">0.10</set>
+</KatalaSwiftwind>

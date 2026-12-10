@@ -1,0 +1,3 @@
+<KatalaSwiftwind>
+	<!-- Wood frame upgrades cost 5 planks. -->
+	<set xpath="/blocks/block[@name='frameShapes']/property[@class='UpgradeBlock']/property[@name='ItemCount']/@value">5</set></KatalaSwiftwind>

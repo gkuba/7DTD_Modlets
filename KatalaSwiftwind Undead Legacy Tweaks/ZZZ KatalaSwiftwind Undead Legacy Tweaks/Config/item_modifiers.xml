@@ -1,0 +1,6 @@
+<KatalaSwiftwind>
+	<!-- Fist weapons (tag "knuckles") can take the club spikes, the club chain and the serrated blade. -->
+	<append xpath="/item_modifiers/item_modifier[@name='modMeleeClubMetalSpikes']/@installable_tags">,knuckles</append>
+	<append xpath="/item_modifiers/item_modifier[@name='modMeleeClubMetalChain']/@installable_tags">,knuckles</append>
+	<append xpath="/item_modifiers/item_modifier[@name='modMeleeSerratedBlade']/@installable_tags">,knuckles</append>
+</KatalaSwiftwind>

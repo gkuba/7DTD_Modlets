@@ -2,7 +2,7 @@
 <xml>
 	<Name value="KatalaSwiftwind_UL_Tweaks" />
 	<DisplayName value="KatalaSwiftwind Undead Legacy Tweaks" />
-	<Version value="1.0" />
-	<Description value="Small server-side tweaks for Undead Legacy" />
+	<Version value="1.1" />
+	<Description value="Server-side tweaks for Undead Legacy: XML tweaks, Fuel Saver and Shared Research" />
 	<Author value="KatalaSwiftwind" />
 </xml>

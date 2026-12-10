@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>KatalaSwiftwind_UL_QoL</AssemblyName>
+    <LangVersion>7.3</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <OutputPath>../ZZZ KatalaSwiftwind Undead Legacy QoL Expanded/</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GamePath Condition="'$(GamePath)'==''">/games/SteamLibrary/steamapps/common/7 Days To Die</GamePath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="KatalaQoL.cs" />
+    <Compile Include="KatalaStats.cs" />
+    <Compile Include="KatalaUpgradeStats.cs" />
+    <Compile Include="KatalaScope.cs" />
+    <Compile Include="KatalaPartyTags.cs" />
+    <Compile Include="KatalaPartyColors.cs" />
+    <Compile Include="KatalaStorage.cs" />
+    <Compile Include="KatalaStorageExtras.cs" />
+    <Compile Include="KatalaSettings.cs" />
+    <Compile Include="KatalaEquipment.cs" />
+    <Compile Include="KatalaStashRadar.cs" />
+    <Compile Include="KatalaPriorityQueue.cs" />
+    <Compile Include="KatalaHonkToOpen.cs" />
+    <Compile Include="KatalaQuickMove.cs" />
+    <Compile Include="KatalaCharacterPreview.cs" />
+    <Compile Include="KatalaSelfAttributes.cs" />
+    <Compile Include="KatalaBroadcastDefault.cs" />
+    <Reference Include="Assembly-CSharp"><HintPath>$(GamePath)/7DaysToDie_Data/Managed/Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Assembly-CSharp-firstpass"><HintPath>$(GamePath)/7DaysToDie_Data/Managed/Assembly-CSharp-firstpass.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="LogLibrary"><HintPath>$(GamePath)/7DaysToDie_Data/Managed/LogLibrary.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(GamePath)/7DaysToDie_Data/Managed/UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>$(GamePath)/7DaysToDie_Data/Managed/UnityEngine.InputLegacyModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Unity.Postprocessing.Runtime"><HintPath>$(GamePath)/7DaysToDie_Data/Managed/Unity.Postprocessing.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="InControl"><HintPath>$(GamePath)/7DaysToDie_Data/Managed/InControl.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="NGUI"><HintPath>$(GamePath)/7DaysToDie_Data/Managed/NGUI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UndeadLegacy"><HintPath>$(GamePath)/Mods/UndeadLegacy/UndeadLegacy.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(GamePath)/Mods/0_TFP_Harmony/0Harmony.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

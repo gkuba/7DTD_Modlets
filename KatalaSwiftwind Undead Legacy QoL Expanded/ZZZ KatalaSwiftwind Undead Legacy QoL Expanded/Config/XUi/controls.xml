@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<configs>
+
+	<!-- Quick Move (Alt + mouse wheel on item slots; based on Bio's Quick Move, Nexus 12375).
+	     Undead Legacy already turns on scroll events for the backpack, loot containers and vehicle storage.
+	     The toolbelt and workstation grids do not, so no wheel event reaches them. Flipping the control template default is enough. -->
+	<set xpath="/controls/ulmStackToolbelt/@on_scroll">true</set>
+	<set xpath="/controls/ulmStack90/@on_scroll">true</set>
+
+</configs>

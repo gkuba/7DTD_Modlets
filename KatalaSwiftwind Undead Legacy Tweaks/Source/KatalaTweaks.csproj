@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>KatalaSwiftwind_UL_Tweaks</AssemblyName>
+    <LangVersion>7.3</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <OutputPath>../ZZZ KatalaSwiftwind Undead Legacy Tweaks/</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GamePath Condition="'$(GamePath)'==''">/games/SteamLibrary/steamapps/common/7 Days To Die</GamePath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="KatalaTweaks.cs" />
+    <Compile Include="KatalaFuelSaver.cs" />
+    <Compile Include="KatalaSharedResearch.cs" />
+    <Compile Include="KatalaClearQuestFix.cs" />
+    <Reference Include="Assembly-CSharp"><HintPath>$(GamePath)/7DaysToDie_Data/Managed/Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="LogLibrary"><HintPath>$(GamePath)/7DaysToDie_Data/Managed/LogLibrary.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(GamePath)/7DaysToDie_Data/Managed/UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UndeadLegacy"><HintPath>$(GamePath)/Mods/UndeadLegacy/UndeadLegacy.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(GamePath)/Mods/0_TFP_Harmony/0Harmony.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,31 @@
+<KatalaSwiftwind>
+	<!-- Starter class and starter dyes: changes to the starter bag. -->
+	<!-- Class Token: the starter bag is its only source. -->
+	<append xpath="/lootcontainers/lootgroup[@name='groupStarterKit']">
+		<item name="kswClassToken" count="1"/>
+	</append>
+
+	<!-- The pistol and 9mm ammo now come from the class coin. -->
+	<remove xpath="/lootcontainers/lootgroup[@name='groupStarterKit']/item[@name='ammo9mmBulletBall']"/>
+	<remove xpath="/lootcontainers/lootgroup[@name='groupStarterKit']/item[@name='ulmGunKineticPistolMakarov']"/>
+
+	<!-- 1 to 2 random dyes in every starter bag. To change the amount, edit the count on the group line.
+	     The dye group must be defined BEFORE the starter kit group that uses it, so it is inserted in front of it. -->
+	<insertBefore xpath="/lootcontainers/lootgroup[@name='groupStarterKit']">
+		<lootgroup name="kswStarterDyes" count="1">
+			<item name="modDyeWhite"/>
+			<item name="modDyeBrown"/>
+			<item name="modDyeRed"/>
+			<item name="modDyeOrange"/>
+			<item name="modDyeYellow"/>
+			<item name="modDyeGreen"/>
+			<item name="modDyeBlue"/>
+			<item name="modDyePurple"/>
+			<item name="modDyeBlack"/>
+			<item name="modDyePink"/>
+		</lootgroup>
+	</insertBefore>
+	<append xpath="/lootcontainers/lootgroup[@name='groupStarterKit']">
+		<item group="kswStarterDyes" count="1,2"/>
+	</append>
+</KatalaSwiftwind>

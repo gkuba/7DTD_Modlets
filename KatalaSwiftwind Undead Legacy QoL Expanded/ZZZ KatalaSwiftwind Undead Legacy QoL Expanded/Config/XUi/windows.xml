@@ -1,0 +1,474 @@
+<configs>
+	<!-- Adds a hidden block to Undead Legacy's item info window. The DLL fills it in and shows it only for items that scrap into research data. -->
+	<append xpath="/windows/window[@name='itemInfoPanel']">
+		<rect depth="10" name="kswDataInfoBlock" pos="0,-600" size="320,192" visible="false">
+			<label depth="11" name="kswDataInfoTitle" pos="0,-4" size="320,28" text="" font_size="20" justify="center" color="[lightGrey]" effect="outline" effect_distance="1,1" effect_color="0,0,0,255" />
+			<sprite depth="11" name="kswDataInfoIcon" pos="112,-28" size="96,96" atlas="ItemIconAtlas" sprite="ulmResourceResearch" color="255,255,255,255" foregroundlayer="true" />
+			<label depth="11" name="kswDataInfoCount" pos="0,-128" size="320,36" text="" font_size="26" justify="center" style="outline" effect="outline" effect_distance="1,1" effect_color="0,0,0,255" />
+		</rect>
+	</append>
+	<!-- windowCraftingInfo: name the info body so the DLL can hide it, and add the (hidden) Stats card over it. -->
+	<setattribute xpath="/windows/window[@name='windowCraftingInfo']/rect[1]/rect[@pos='0,-252']" name="name">kswCraftBody</setattribute>
+	<append xpath="/windows/window[@name='windowCraftingInfo']/rect[1]">
+		<rect depth="30" name="kswStatsCard" pos="0,-252" size="320,540" visible="false">
+			<sprite depth="29" style="background" size="320,540"/>
+			<grid depth="30" pos="0,-6" rows="17" cols="1" cell_width="320" cell_height="26" repeat_content="false" arrangement="horizontal" hide_inactive="true">
+				<rect name="kswStat0" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat1" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat2" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat3" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat4" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat5" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat6" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat7" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat8" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat9" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat10" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat11" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat12" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat13" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat14" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat15" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat16" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+			</grid>
+			<sprite depth="30" style="backgroundWeak" pos="0,-446" size="320,92"/>
+			<label depth="31" name="kswStatsDesc" pos="10,-452" size="300,80" font_size="18" justify="center" style="outline" text="" parse_actions="true"/>
+		</rect>
+	</append>
+	<!-- windowPoweredCraftingInfo: name the info body so the DLL can hide it, and add the (hidden) Stats card over it. -->
+	<setattribute xpath="/windows/window[@name='windowPoweredCraftingInfo']/rect[1]/rect[@pos='0,-252']" name="name">kswCraftBody</setattribute>
+	<append xpath="/windows/window[@name='windowPoweredCraftingInfo']/rect[1]">
+		<rect depth="30" name="kswStatsCard" pos="0,-252" size="320,540" visible="false">
+			<sprite depth="29" style="background" size="320,540"/>
+			<grid depth="30" pos="0,-6" rows="17" cols="1" cell_width="320" cell_height="26" repeat_content="false" arrangement="horizontal" hide_inactive="true">
+				<rect name="kswStat0" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat1" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat2" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat3" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat4" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat5" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat6" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat7" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat8" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat9" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat10" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat11" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat12" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat13" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat14" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat15" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswStat16" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<rect depth="1" pos="0,-23" size="320,3">
+						<sprite depth="2" style="ulmFilled" color="32,32,32,128" foregroundlayer="true"/>
+						<sprite depth="3" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill0" foregroundlayer="true"/>
+						<sprite depth="4" style="ulmFilled" sprite="ui_item_stat_fill" color="128,128,128" name="kswStatFill1" foregroundlayer="true"/>
+					</rect>
+					<sprite depth="10" name="kswStatIcon" pos="5,-3" size="20,20"/>
+					<label depth="10" name="kswStatTitle" pos="33,-3" size="140,22" font_size="16" style="outline" upper_case="true"/>
+					<label depth="10" name="kswStatValue" pos="120,-3" size="196,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+			</grid>
+			<sprite depth="30" style="backgroundWeak" pos="0,-446" size="320,92"/>
+			<label depth="31" name="kswStatsDesc" pos="10,-452" size="300,80" font_size="18" justify="center" style="outline" text="" parse_actions="true"/>
+		</rect>
+	</append>
+	<!-- Upgrade window: book button next to the pin, and the (hidden) current-vs-upgraded stats table that replaces the ingredient grid. -->
+	<append xpath="/windows/window[@name='windowModificationStation']/rect[@name='content']/rect[@name='tabArea2']/rect[@visible='{canUpgrade}']">
+		<rect pos="295,-218" rotation="180">
+			<ulmSort id="kswBtnUpgradeStats" sprite="ui_game_symbol_book" tooltip_key="kswUpgradeStatsTip"/>
+		</rect>
+	</append>
+	<append xpath="/windows/window[@name='windowModificationStation']/rect[@name='content']">
+		<rect depth="30" name="kswUpgradeCard" pos="10,-262" size="320,246" visible="false">
+			<sprite depth="29" style="background" size="320,246"/>
+			<grid depth="30" pos="0,0" rows="9" cols="1" cell_width="320" cell_height="26" repeat_content="false" arrangement="horizontal" hide_inactive="true">
+				<rect size="320,26">
+					<sprite style="background" size="320,26"/>
+					<label depth="10" name="kswUpHeadStat" pos="6,-3" size="130,22" font_size="16" style="outline" upper_case="true" color="222,206,163"/>
+					<label depth="10" name="kswUpHeadCurrent" pos="130,-3" size="90,22" font_size="16" justify="right" style="outline" upper_case="true" color="222,206,163"/>
+					<label depth="10" name="kswUpHeadUpgraded" pos="222,-3" size="96,22" font_size="16" justify="right" style="outline" upper_case="true" color="222,206,163"/>
+					<sprite depth="11" pos="0,-24" size="320,2" style="ulmFilled" color="222,206,163,160" foregroundlayer="true"/>
+				</rect>
+				<rect name="kswUpRow0" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<label depth="10" name="kswUpTitle" pos="6,-3" size="130,22" font_size="16" style="outline"/>
+					<label depth="10" name="kswUpCurrent" pos="130,-3" size="90,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+					<label depth="10" name="kswUpUpgraded" pos="222,-3" size="96,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswUpRow1" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<label depth="10" name="kswUpTitle" pos="6,-3" size="130,22" font_size="16" style="outline"/>
+					<label depth="10" name="kswUpCurrent" pos="130,-3" size="90,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+					<label depth="10" name="kswUpUpgraded" pos="222,-3" size="96,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswUpRow2" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<label depth="10" name="kswUpTitle" pos="6,-3" size="130,22" font_size="16" style="outline"/>
+					<label depth="10" name="kswUpCurrent" pos="130,-3" size="90,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+					<label depth="10" name="kswUpUpgraded" pos="222,-3" size="96,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswUpRow3" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<label depth="10" name="kswUpTitle" pos="6,-3" size="130,22" font_size="16" style="outline"/>
+					<label depth="10" name="kswUpCurrent" pos="130,-3" size="90,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+					<label depth="10" name="kswUpUpgraded" pos="222,-3" size="96,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswUpRow4" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<label depth="10" name="kswUpTitle" pos="6,-3" size="130,22" font_size="16" style="outline"/>
+					<label depth="10" name="kswUpCurrent" pos="130,-3" size="90,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+					<label depth="10" name="kswUpUpgraded" pos="222,-3" size="96,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswUpRow5" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<label depth="10" name="kswUpTitle" pos="6,-3" size="130,22" font_size="16" style="outline"/>
+					<label depth="10" name="kswUpCurrent" pos="130,-3" size="90,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+					<label depth="10" name="kswUpUpgraded" pos="222,-3" size="96,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswUpRow6" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<label depth="10" name="kswUpTitle" pos="6,-3" size="130,22" font_size="16" style="outline"/>
+					<label depth="10" name="kswUpCurrent" pos="130,-3" size="90,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+					<label depth="10" name="kswUpUpgraded" pos="222,-3" size="96,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+				<rect name="kswUpRow7" size="320,26" visible="false">
+					<sprite style="background" size="320,26"/>
+					<label depth="10" name="kswUpTitle" pos="6,-3" size="130,22" font_size="16" style="outline"/>
+					<label depth="10" name="kswUpCurrent" pos="130,-3" size="90,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+					<label depth="10" name="kswUpUpgraded" pos="222,-3" size="96,22" font_size="16" justify="right" style="outline" color="[labelColor2]"/>
+				</rect>
+			</grid>
+		</rect>
+	</append>
+</configs>

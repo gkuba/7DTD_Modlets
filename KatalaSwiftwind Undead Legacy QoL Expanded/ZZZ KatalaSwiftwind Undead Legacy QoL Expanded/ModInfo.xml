@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+	<Name value="KatalaSwiftwind_UL_QoL" />
+	<DisplayName value="KatalaSwiftwind Undead Legacy QoL Expanded" />
+	<Version value="1.3" />
+	<Description value="Quality-of-life additions for Undead Legacy that run on the player's side. Data Info Display: shows the research data a book or magazine gives when scrapped. Stats row: a Stats button in the recipe windows that shows the stats of the item being crafted." />
+	<Author value="KatalaSwiftwind" />
+</xml>

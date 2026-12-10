@@ -1,0 +1,29 @@
+Key,File,Type,UsedInMainMenu,NoTranslate,english
+kswDataInfoTitle,UI,Label,,,You will receive it after disposal:
+kswActionStats,UI,Label,,,Stats
+kswActionIngredients,UI,Label,,,Ingredients
+kswUpgradeStatsTip,UI,Label,,,Stats after upgrade
+kswUpColStat,UI,Label,,,Stat
+kswUpColCurrent,UI,Label,,,Current
+kswUpColUpgraded,UI,Label,,,Upgraded
+kswUpgradeStatsHeader,UI,Label,,,Upgrade stats
+kswModPocketQuintuple,item_modifiers,mod,,,Military Quintuple Pockets
+kswModPocketQuintupleDesc,item_modifiers,mod,,,"[decea3]Armor Mod[-]\nExpands your inventory capacity when added to armor. The step after Military Quad Pockets."
+ulmModArmorCoolingMeshDesc,item_modifiers,mod,,,"This armor modification adds insulation against harsh hot weather. Fits thermal clothing only."
+ulmModArmorInsulatedLinerDesc,item_modifiers,mod,,,This armor mod gives you insulation from the cold. Fits thermal clothing only.
+kswClassToken,items,Item,,,"Class Token"
+kswClassTokenDesc,items,Item,,,"A one-of-a-kind token. Craft it into the coin of ONE class: Enforcer, Specialist, Assault, Scout or Recon. You only get one, so choose wisely."
+kswClassCoinEnforcer,items,Item,,,"Enforcer Class Coin"
+kswClassCoinEnforcerDesc,items,Item,,,"Coin of the Enforcer class. Use it to receive your class starter gear."
+kswClassCoinSpecialist,items,Item,,,"Specialist Class Coin"
+kswClassCoinSpecialistDesc,items,Item,,,"Coin of the Specialist class. Use it to receive your class starter gear."
+kswClassCoinAssault,items,Item,,,"Assault Class Coin"
+kswClassCoinAssaultDesc,items,Item,,,"Coin of the Assault class. Use it to receive your class starter gear."
+kswClassCoinScout,items,Item,,,"Scout Class Coin"
+kswClassCoinScoutDesc,items,Item,,,"Coin of the Scout class. Use it to receive your class starter gear."
+kswClassCoinRecon,items,Item,,,"Recon Class Coin"
+kswClassCoinReconDesc,items,Item,,,"Coin of the Recon class. Use it to receive your class starter gear."
+kswStashRadarSearchTooltip,UI,Label,,,Search inventory; Enter also searches the broadcasting storage in range
+kswStashRadarNoText,UI,Label,,,Type an item name in the search box first
+kswStashRadarNoHits,UI,Label,,,No broadcasting container in range holds {0}
+kswStashRadarHits,UI,Label,,,Found {0} in {1} container(s)

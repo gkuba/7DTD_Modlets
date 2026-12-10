@@ -1,0 +1,266 @@
+<KatalaSwiftwind>
+	<!-- Equipment balance: pocket research, the quintuple pocket and pocket upgrade costs. -->
+
+	<!-- Simple and Cargo pockets: researched earlier, at the tier 1 research station, with general research data
+	     instead of armour research data and smaller material costs.
+	     Undead Legacy: Simple 100 armour data at tier 2, Cargo 200 armour data at tier 3. This mod: 50 and 100 research data at tier 1. -->
+	<set xpath="/recipes/research[@name='ulmModArmorPocketT1']/@area">ulmStationResearch_1</set>
+	<setattribute xpath="/recipes/research[@name='ulmModArmorPocketT1']/ingredient[@name='ulmResourceResearchArmor']" name="name">ulmResourceResearch</setattribute>
+	<set xpath="/recipes/research[@name='ulmModArmorPocketT1']/ingredient[@name='ulmResourceResearch']/@count">50</set>
+	<set xpath="/recipes/research[@name='ulmModArmorPocketT1']/ingredient[@name='resourceCloth']/@count">10</set>
+	<set xpath="/recipes/research[@name='ulmModArmorPocketT1']/ingredient[@name='resourceLeather']/@count">5</set>
+	<set xpath="/recipes/research[@name='ulmModArmorPocketT1']/ingredient[@name='resourceSewingKit']/@count">1</set>
+	<set xpath="/recipes/research[@name='ulmModArmorPocketT1']/ingredient[@name='resourceDuctTape']/@count">1</set>
+
+	<set xpath="/recipes/research[@name='ulmModArmorPocketT2']/@area">ulmStationResearch_1</set>
+	<setattribute xpath="/recipes/research[@name='ulmModArmorPocketT2']/ingredient[@name='ulmResourceResearchArmor']" name="name">ulmResourceResearch</setattribute>
+	<set xpath="/recipes/research[@name='ulmModArmorPocketT2']/ingredient[@name='ulmResourceResearch']/@count">100</set>
+	<set xpath="/recipes/research[@name='ulmModArmorPocketT2']/ingredient[@name='resourceCloth']/@count">20</set>
+	<set xpath="/recipes/research[@name='ulmModArmorPocketT2']/ingredient[@name='resourceLeather']/@count">10</set>
+	<set xpath="/recipes/research[@name='ulmModArmorPocketT2']/ingredient[@name='resourceSewingKit']/@count">1</set>
+	<set xpath="/recipes/research[@name='ulmModArmorPocketT2']/ingredient[@name='resourceDuctTape']/@count">2</set>
+
+	<!-- One pocket line in the research tree: the military pockets now follow the Cargo pocket instead of medium armour T3.
+	     The Simple pocket and the three armour rows move down to make room for it. Triple pockets need the tier 2 station (Undead Legacy: tier 3). -->
+	<set xpath="/recipes/research[@name='modArmorStoragePocket']/@parent">ulmModArmorPocketT2</set>
+	<set xpath="/recipes/research[@name='modArmorStoragePocket']/@pos">3,0</set>
+	<set xpath="/recipes/research[@name='ulmModArmorPocketT1']/@pos">0,-4</set>
+	<set xpath="/recipes/research[@name='researchArmorLightT1']/@pos">6,-4</set>
+	<set xpath="/recipes/research[@name='researchArmorMediumT1']/@pos">6,-8</set>
+	<set xpath="/recipes/research[@name='researchArmorHeavyT1']/@pos">6,-12</set>
+	<set xpath="/recipes/research[@name='modArmorTripleStoragePocket']/@area">ulmStationResearch_2</set>
+
+	<!-- Military Quintuple Pockets: research after the quad pockets at the tier 3 station, crafted at the Tailor's Station.
+	     No unlocks list, so the research unlocks the recipe of the same name. -->
+	<append xpath="/recipes">
+		<research name="kswModPocketQuintuple" area="ulmStationResearch_3" pos="3,0" parent="modArmorQuadStoragePocket">
+			<ingredient name="ulmResourceResearchArmor" count="250" />
+			<ingredient name="resourceLeather" count="50" />
+			<ingredient name="ulmResourceMilitaryFiber" count="25" />
+			<ingredient name="resourceScrapPolymers" count="25" />
+			<ingredient name="resourceMechanicalParts" count="15" />
+		</research>
+		<recipe name="kswModPocketQuintuple" area="ulmStationTailor_1" time="45" tags="learnable">
+			<ingredient name="resourceLeather" count="50" />
+			<ingredient name="ulmResourceMilitaryFiber" count="25" />
+			<ingredient name="resourceScrapPolymers" count="25" />
+			<ingredient name="resourceMechanicalParts" count="15" />
+			<ingredient name="resourceSewingKit" count="5" />
+			<ingredient name="resourceDuctTape" count="5" />
+		</recipe>
+	</append>
+
+	<!-- Upgrade costs (Maintenance Station) for Simple and Cargo pockets, which no longer share the military pockets' lists.
+	     Grade-based textiles: cloth and resin, then glue and fabric, then leather, then military fiber. Sewing kits start at the upgrade into 51-60.
+	     Cargo pockets cost about twice as much as Simple pockets. These are new lists of our own; no other list is changed,
+	     so trader repair rows (repair_T) elsewhere are not touched. -->
+	<append xpath="/recipes">
+		<modify group="kswMG_PocketSimple1">
+			<upgrade quality="1,10" area="maintenance_1">
+				<ingredient name="resourceCloth" count="3" />
+				<ingredient name="ulmResourceResin" count="1" />
+			</upgrade>
+			<upgrade quality="11,20" area="maintenance_1">
+				<ingredient name="resourceCloth" count="5" />
+				<ingredient name="ulmResourceResin" count="2" />
+			</upgrade>
+			<upgrade quality="21,30" area="maintenance_1">
+				<ingredient name="resourceCloth" count="6" />
+				<ingredient name="resourceGlue" count="1" />
+			</upgrade>
+			<upgrade quality="31,40" area="maintenance_1">
+				<ingredient name="ulmResourceClothFabric" count="3" />
+				<ingredient name="resourceGlue" count="1" />
+			</upgrade>
+			<upgrade quality="41,50" area="maintenance_2">
+				<ingredient name="ulmResourceClothFabric" count="4" />
+				<ingredient name="resourceGlue" count="2" />
+				<ingredient name="ulmResourceResearchArmor" count="2" />
+			</upgrade>
+			<upgrade quality="51,60" area="maintenance_2">
+				<ingredient name="resourceLeather" count="3" />
+				<ingredient name="resourceDuctTape" count="1" />
+				<ingredient name="resourceSewingKit" count="1" />
+				<ingredient name="ulmResourceResearchArmor" count="4" />
+			</upgrade>
+			<upgrade quality="61,70" area="maintenance_2">
+				<ingredient name="resourceLeather" count="5" />
+				<ingredient name="resourceDuctTape" count="2" />
+				<ingredient name="resourceSewingKit" count="1" />
+				<ingredient name="ulmResourceResearchArmor" count="6" />
+			</upgrade>
+			<upgrade quality="71,80" area="maintenance_2">
+				<ingredient name="ulmResourceMilitaryFiber" count="2" />
+				<ingredient name="ulmResourceAdhesive" count="1" />
+				<ingredient name="resourceSewingKit" count="1" />
+				<ingredient name="ulmResourceResearchArmor" count="8" />
+			</upgrade>
+			<upgrade quality="81,89" area="maintenance_2">
+				<ingredient name="ulmResourceMilitaryFiber" count="2" />
+				<ingredient name="ulmResourceAdhesive" count="1" />
+				<ingredient name="resourceSewingKit" count="1" />
+				<ingredient name="ulmResourceResearchArmor" count="8" />
+			</upgrade>
+		</modify>
+		<modify group="kswMG_PocketSimple2">
+			<upgrade quality="1,10" area="maintenance_2">
+				<ingredient name="resourceCloth" count="6" />
+				<ingredient name="ulmResourceResin" count="2" />
+			</upgrade>
+			<upgrade quality="11,20" area="maintenance_2">
+				<ingredient name="resourceCloth" count="9" />
+				<ingredient name="ulmResourceResin" count="3" />
+			</upgrade>
+			<upgrade quality="21,30" area="maintenance_2">
+				<ingredient name="resourceCloth" count="12" />
+				<ingredient name="resourceGlue" count="1" />
+			</upgrade>
+			<upgrade quality="31,40" area="maintenance_2">
+				<ingredient name="ulmResourceClothFabric" count="5" />
+				<ingredient name="resourceGlue" count="2" />
+			</upgrade>
+			<upgrade quality="41,50" area="maintenance_2">
+				<ingredient name="ulmResourceClothFabric" count="8" />
+				<ingredient name="resourceGlue" count="3" />
+				<ingredient name="ulmResourceResearchArmor" count="3" />
+			</upgrade>
+			<upgrade quality="51,60" area="maintenance_3">
+				<ingredient name="resourceLeather" count="6" />
+				<ingredient name="resourceDuctTape" count="2" />
+				<ingredient name="resourceSewingKit" count="1" />
+				<ingredient name="ulmResourceResearchArmor" count="6" />
+			</upgrade>
+			<upgrade quality="61,70" area="maintenance_3">
+				<ingredient name="resourceLeather" count="9" />
+				<ingredient name="resourceDuctTape" count="3" />
+				<ingredient name="resourceSewingKit" count="1" />
+				<ingredient name="ulmResourceResearchArmor" count="9" />
+			</upgrade>
+			<upgrade quality="71,80" area="maintenance_3">
+				<ingredient name="ulmResourceMilitaryFiber" count="4" />
+				<ingredient name="ulmResourceAdhesive" count="2" />
+				<ingredient name="resourceSewingKit" count="2" />
+				<ingredient name="ulmResourceResearchArmor" count="12" />
+			</upgrade>
+			<upgrade quality="81,89" area="maintenance_3">
+				<ingredient name="ulmResourceMilitaryFiber" count="4" />
+				<ingredient name="ulmResourceAdhesive" count="2" />
+				<ingredient name="resourceSewingKit" count="2" />
+				<ingredient name="ulmResourceResearchArmor" count="12" />
+			</upgrade>
+		</modify>
+	</append>
+
+	<!-- Starter class: crafting a class coin from the token -->
+	<append xpath="/recipes">
+		<!-- No "area": crafted in the player's inventory. Each uses up the one Class Token. -->
+		<recipe name="kswClassCoinEnforcer"   count="1" time="1" always_unlocked="true"><ingredient name="kswClassToken" count="1"/></recipe>
+		<recipe name="kswClassCoinSpecialist" count="1" time="1" always_unlocked="true"><ingredient name="kswClassToken" count="1"/></recipe>
+		<recipe name="kswClassCoinAssault"    count="1" time="1" always_unlocked="true"><ingredient name="kswClassToken" count="1"/></recipe>
+		<recipe name="kswClassCoinScout"      count="1" time="1" always_unlocked="true"><ingredient name="kswClassToken" count="1"/></recipe>
+		<recipe name="kswClassCoinRecon"      count="1" time="1" always_unlocked="true"><ingredient name="kswClassToken" count="1"/></recipe>
+	</append>
+
+	<!-- Extra dyes: tailor station recipes for the extra dyes -->
+	<append xpath="/recipes">
+		<recipe name="Dye: Dracula Red" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceCropChrysanthemumPlant" count="10"/>
+		</recipe>
+		<recipe name="Dye: Deep Red" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceCropChrysanthemumPlant" count="10"/>
+		</recipe>
+		<recipe name="Dye: Dracula Orange" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceCropChrysanthemumPlant" count="10"/>
+			<ingredient name="resourceCropGoldenrodPlant" count="10"/>
+		</recipe>
+		<recipe name="Dye: Dracula Yellow" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceCropGoldenrodPlant" count="10"/>
+		</recipe>
+		<recipe name="Dye: Dracula Green" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceYuccaFibers" count="30"/>
+		</recipe>
+		<recipe name="Dye: Dracula Blue" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="foodCropBlueberries" count="10"/>
+		</recipe>
+		<recipe name="Dye: Dracula Cyan" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="foodCropBlueberries" count="10"/>
+		</recipe>
+		<recipe name="Dye: Dracula Purple" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceCropChrysanthemumPlant" count="5"/>
+			<ingredient name="foodCropBlueberries" count="5"/>
+		</recipe>
+		<recipe name="Dye: Royal Purple" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceCropChrysanthemumPlant" count="5"/>
+			<ingredient name="foodCropBlueberries" count="5"/>
+		</recipe>
+		<recipe name="Dye: Dracula Pink" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="resourceCropChrysanthemumPlant" count="3"/>
+			<ingredient name="resourceCropCottonPlant" count="7"/>
+		</recipe>
+		<recipe name="Dye: Dracula Black" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="ulmResourceCoalPowder" count="5"/>
+		</recipe>
+		<recipe name="Dye: Dracula Grey" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="ulmResourceCoalPowder" count="5"/>
+		</recipe>
+		<recipe name="Dye: Dracula White" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="ulmResourceCoalPowder" count="5"/>
+		</recipe>
+		<recipe name="Dye: True Black" time="60" area="ulmStationTailor_1" tags="learnable">
+			<ingredient name="resourcePaint" count="5"/>
+			<ingredient name="ulmResourceCoalPowder" count="5"/>
+		</recipe>
+	</append>
+
+	<append xpath="/recipes/research[@name='modDyeRed']">
+		<unlocks name="modDyeRed"/>
+		<unlocks name="Dye: Dracula Red"/>
+		<unlocks name="Dye: Deep Red"/>
+	</append>
+	<append xpath="/recipes/research[@name='modDyeOrange']">
+		<unlocks name="modDyeOrange"/>
+		<unlocks name="Dye: Dracula Orange"/>
+	</append>
+	<append xpath="/recipes/research[@name='modDyeYellow']">
+		<unlocks name="modDyeYellow"/>
+		<unlocks name="Dye: Dracula Yellow"/>
+	</append>
+	<append xpath="/recipes/research[@name='modDyeGreen']">
+		<unlocks name="modDyeGreen"/>
+		<unlocks name="Dye: Dracula Green"/>
+	</append>
+	<append xpath="/recipes/research[@name='modDyeBlue']">
+		<unlocks name="modDyeBlue"/>
+		<unlocks name="Dye: Dracula Blue"/>
+		<unlocks name="Dye: Dracula Cyan"/>
+	</append>
+	<append xpath="/recipes/research[@name='modDyePurple']">
+		<unlocks name="modDyePurple"/>
+		<unlocks name="Dye: Dracula Purple"/>
+		<unlocks name="Dye: Royal Purple"/>
+	</append>
+	<append xpath="/recipes/research[@name='modDyePink']">
+		<unlocks name="modDyePink"/>
+		<unlocks name="Dye: Dracula Pink"/>
+	</append>
+	<append xpath="/recipes/research[@name='modDyeBlack']">
+		<unlocks name="modDyeBlack"/>
+		<unlocks name="Dye: Dracula Black"/>
+		<unlocks name="Dye: Dracula Grey"/>
+		<unlocks name="Dye: Dracula White"/>
+		<unlocks name="Dye: True Black"/>
+	</append>
+</KatalaSwiftwind>

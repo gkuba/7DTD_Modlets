@@ -1,0 +1,13 @@
+Key,File,Type,UsedInMainMenu,NoTranslate,english
+kswResearchSynced,UI,Label,,,Party research synced: {0}
+kswResearchSyncedMore,UI,Label,,,Party research synced: {0} ({1} in total)
+kswResearchShared,UI,Label,,,Party research shared with your party: {0}
+kswResearchSharedMore,UI,Label,,,Party research shared with your party: {0} ({1} in total)
+kswResearchPaused,UI,Label,,,Party research paused: {0} are not mutual allies
+kswResearchPausedMore,UI,Label,,,Party research paused: {0} and {1} more pairs are not mutual allies
+kswResearchPair,UI,Label,,,{0} and {1}
+skillTreeCharismaRegenDesc,UI,Label,,,"[decea3]{0}[-] increased Health Regeneration for you, nearby Allies and Party Members"
+skillTreeCharismaDamageDesc,UI,Label,,,"[decea3]{0}[-] increased Damage for you, nearby Allies and Party Members"
+skillTreeCharismaResistanceDesc,UI,Label,,,"[decea3]{0}[-] increased Physical Resistance for you, nearby Allies and Party Members"
+skillTreeCharismaLootDesc,UI,Label,,,"[decea3]{0}[-] increased Loot for you, nearby Allies and Party Members"
+skillTreeCharismaAttributesDesc,UI,Label,,,"[decea3]{0}[-] to all Attributes for you, nearby Allies and Party Members"

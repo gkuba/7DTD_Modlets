@@ -1,0 +1,10 @@
+<configs>
+	<!-- Party member marker: shown at any distance, above the head. The DLL adds the name and hides the arrow. -->
+	<set xpath="/nav_object_classes/nav_object_class[@name='party']/onscreen_settings/property[@name='max_distance']/@value">-1</set>
+	<set xpath="/nav_object_classes/nav_object_class[@name='party']/onscreen_settings/property[@name='offset']/@value">0,0.7,0</set>
+	<append xpath="/nav_object_classes/nav_object_class[@name='party']/onscreen_settings">
+		<property name="use_head_offset" value="true"/>
+		<property name="sprite_size" value="16"/>
+		<property name="font_size" value="18"/>
+	</append>
+</configs>

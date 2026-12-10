@@ -1,0 +1,96 @@
+<KatalaSwiftwind>
+	<!-- Equipment balance: mod slots on armour, backpacks and thermal clothing. -->
+
+	<!-- Combat armour (the 16 Undead Legacy sets, head, chest, hands and feet): one more mod slot at every grade.
+	     Undead Legacy: 1 / 2 / 3 / 4 / 5 / 6. This mod: 2 / 3 / 4 / 5 / 6 / 7. -->
+	<set xpath="/items/item[contains(' armorPrimitiveHelmet armorPrimitiveOutfit armorPrimitiveGloves armorPrimitiveBoots armorLumberjackHelmet armorLumberjackOutfit armorLumberjackGloves armorLumberjackBoots armorPreacherHelmet armorPreacherOutfit armorPreacherGloves armorPreacherBoots armorRogueHelmet armorRogueOutfit armorRogueGloves armorRogueBoots armorAthleticHelmet armorAthleticOutfit armorAthleticGloves armorAthleticBoots armorEnforcerHelmet armorEnforcerOutfit armorEnforcerGloves armorEnforcerBoots armorFarmerHelmet armorFarmerOutfit armorFarmerGloves armorFarmerBoots armorBikerHelmet armorBikerOutfit armorBikerGloves armorBikerBoots armorScavengerHelmet armorScavengerOutfit armorScavengerGloves armorScavengerBoots armorRangerHelmet armorRangerOutfit armorRangerGloves armorRangerBoots armorCommandoHelmet armorCommandoOutfit armorCommandoGloves armorCommandoBoots armorAssassinHelmet armorAssassinOutfit armorAssassinGloves armorAssassinBoots armorMinerHelmet armorMinerOutfit armorMinerGloves armorMinerBoots armorNomadHelmet armorNomadOutfit armorNomadGloves armorNomadBoots armorNerdHelmet armorNerdOutfit armorNerdGloves armorNerdBoots armorRaiderHelmet armorRaiderOutfit armorRaiderGloves armorRaiderBoots ', concat(' ', @name, ' '))]//passive_effect[@name='ModSlots' and @operation='base_set' and @tier='1,20']/@value">2</set>
+	<set xpath="/items/item[contains(' armorPrimitiveHelmet armorPrimitiveOutfit armorPrimitiveGloves armorPrimitiveBoots armorLumberjackHelmet armorLumberjackOutfit armorLumberjackGloves armorLumberjackBoots armorPreacherHelmet armorPreacherOutfit armorPreacherGloves armorPreacherBoots armorRogueHelmet armorRogueOutfit armorRogueGloves armorRogueBoots armorAthleticHelmet armorAthleticOutfit armorAthleticGloves armorAthleticBoots armorEnforcerHelmet armorEnforcerOutfit armorEnforcerGloves armorEnforcerBoots armorFarmerHelmet armorFarmerOutfit armorFarmerGloves armorFarmerBoots armorBikerHelmet armorBikerOutfit armorBikerGloves armorBikerBoots armorScavengerHelmet armorScavengerOutfit armorScavengerGloves armorScavengerBoots armorRangerHelmet armorRangerOutfit armorRangerGloves armorRangerBoots armorCommandoHelmet armorCommandoOutfit armorCommandoGloves armorCommandoBoots armorAssassinHelmet armorAssassinOutfit armorAssassinGloves armorAssassinBoots armorMinerHelmet armorMinerOutfit armorMinerGloves armorMinerBoots armorNomadHelmet armorNomadOutfit armorNomadGloves armorNomadBoots armorNerdHelmet armorNerdOutfit armorNerdGloves armorNerdBoots armorRaiderHelmet armorRaiderOutfit armorRaiderGloves armorRaiderBoots ', concat(' ', @name, ' '))]//passive_effect[@name='ModSlots' and @operation='base_set' and @tier='21,40']/@value">3</set>
+	<set xpath="/items/item[contains(' armorPrimitiveHelmet armorPrimitiveOutfit armorPrimitiveGloves armorPrimitiveBoots armorLumberjackHelmet armorLumberjackOutfit armorLumberjackGloves armorLumberjackBoots armorPreacherHelmet armorPreacherOutfit armorPreacherGloves armorPreacherBoots armorRogueHelmet armorRogueOutfit armorRogueGloves armorRogueBoots armorAthleticHelmet armorAthleticOutfit armorAthleticGloves armorAthleticBoots armorEnforcerHelmet armorEnforcerOutfit armorEnforcerGloves armorEnforcerBoots armorFarmerHelmet armorFarmerOutfit armorFarmerGloves armorFarmerBoots armorBikerHelmet armorBikerOutfit armorBikerGloves armorBikerBoots armorScavengerHelmet armorScavengerOutfit armorScavengerGloves armorScavengerBoots armorRangerHelmet armorRangerOutfit armorRangerGloves armorRangerBoots armorCommandoHelmet armorCommandoOutfit armorCommandoGloves armorCommandoBoots armorAssassinHelmet armorAssassinOutfit armorAssassinGloves armorAssassinBoots armorMinerHelmet armorMinerOutfit armorMinerGloves armorMinerBoots armorNomadHelmet armorNomadOutfit armorNomadGloves armorNomadBoots armorNerdHelmet armorNerdOutfit armorNerdGloves armorNerdBoots armorRaiderHelmet armorRaiderOutfit armorRaiderGloves armorRaiderBoots ', concat(' ', @name, ' '))]//passive_effect[@name='ModSlots' and @operation='base_set' and @tier='41,60']/@value">4</set>
+	<set xpath="/items/item[contains(' armorPrimitiveHelmet armorPrimitiveOutfit armorPrimitiveGloves armorPrimitiveBoots armorLumberjackHelmet armorLumberjackOutfit armorLumberjackGloves armorLumberjackBoots armorPreacherHelmet armorPreacherOutfit armorPreacherGloves armorPreacherBoots armorRogueHelmet armorRogueOutfit armorRogueGloves armorRogueBoots armorAthleticHelmet armorAthleticOutfit armorAthleticGloves armorAthleticBoots armorEnforcerHelmet armorEnforcerOutfit armorEnforcerGloves armorEnforcerBoots armorFarmerHelmet armorFarmerOutfit armorFarmerGloves armorFarmerBoots armorBikerHelmet armorBikerOutfit armorBikerGloves armorBikerBoots armorScavengerHelmet armorScavengerOutfit armorScavengerGloves armorScavengerBoots armorRangerHelmet armorRangerOutfit armorRangerGloves armorRangerBoots armorCommandoHelmet armorCommandoOutfit armorCommandoGloves armorCommandoBoots armorAssassinHelmet armorAssassinOutfit armorAssassinGloves armorAssassinBoots armorMinerHelmet armorMinerOutfit armorMinerGloves armorMinerBoots armorNomadHelmet armorNomadOutfit armorNomadGloves armorNomadBoots armorNerdHelmet armorNerdOutfit armorNerdGloves armorNerdBoots armorRaiderHelmet armorRaiderOutfit armorRaiderGloves armorRaiderBoots ', concat(' ', @name, ' '))]//passive_effect[@name='ModSlots' and @operation='base_set' and @tier='61,80']/@value">5</set>
+	<set xpath="/items/item[contains(' armorPrimitiveHelmet armorPrimitiveOutfit armorPrimitiveGloves armorPrimitiveBoots armorLumberjackHelmet armorLumberjackOutfit armorLumberjackGloves armorLumberjackBoots armorPreacherHelmet armorPreacherOutfit armorPreacherGloves armorPreacherBoots armorRogueHelmet armorRogueOutfit armorRogueGloves armorRogueBoots armorAthleticHelmet armorAthleticOutfit armorAthleticGloves armorAthleticBoots armorEnforcerHelmet armorEnforcerOutfit armorEnforcerGloves armorEnforcerBoots armorFarmerHelmet armorFarmerOutfit armorFarmerGloves armorFarmerBoots armorBikerHelmet armorBikerOutfit armorBikerGloves armorBikerBoots armorScavengerHelmet armorScavengerOutfit armorScavengerGloves armorScavengerBoots armorRangerHelmet armorRangerOutfit armorRangerGloves armorRangerBoots armorCommandoHelmet armorCommandoOutfit armorCommandoGloves armorCommandoBoots armorAssassinHelmet armorAssassinOutfit armorAssassinGloves armorAssassinBoots armorMinerHelmet armorMinerOutfit armorMinerGloves armorMinerBoots armorNomadHelmet armorNomadOutfit armorNomadGloves armorNomadBoots armorNerdHelmet armorNerdOutfit armorNerdGloves armorNerdBoots armorRaiderHelmet armorRaiderOutfit armorRaiderGloves armorRaiderBoots ', concat(' ', @name, ' '))]//passive_effect[@name='ModSlots' and @operation='base_set' and @tier='81,89']/@value">6</set>
+	<set xpath="/items/item[contains(' armorPrimitiveHelmet armorPrimitiveOutfit armorPrimitiveGloves armorPrimitiveBoots armorLumberjackHelmet armorLumberjackOutfit armorLumberjackGloves armorLumberjackBoots armorPreacherHelmet armorPreacherOutfit armorPreacherGloves armorPreacherBoots armorRogueHelmet armorRogueOutfit armorRogueGloves armorRogueBoots armorAthleticHelmet armorAthleticOutfit armorAthleticGloves armorAthleticBoots armorEnforcerHelmet armorEnforcerOutfit armorEnforcerGloves armorEnforcerBoots armorFarmerHelmet armorFarmerOutfit armorFarmerGloves armorFarmerBoots armorBikerHelmet armorBikerOutfit armorBikerGloves armorBikerBoots armorScavengerHelmet armorScavengerOutfit armorScavengerGloves armorScavengerBoots armorRangerHelmet armorRangerOutfit armorRangerGloves armorRangerBoots armorCommandoHelmet armorCommandoOutfit armorCommandoGloves armorCommandoBoots armorAssassinHelmet armorAssassinOutfit armorAssassinGloves armorAssassinBoots armorMinerHelmet armorMinerOutfit armorMinerGloves armorMinerBoots armorNomadHelmet armorNomadOutfit armorNomadGloves armorNomadBoots armorNerdHelmet armorNerdOutfit armorNerdGloves armorNerdBoots armorRaiderHelmet armorRaiderOutfit armorRaiderGloves armorRaiderBoots ', concat(' ', @name, ' '))]//passive_effect[@name='ModSlots' and @operation='base_set' and @tier='90']/@value">7</set>
+
+	<!-- Santa hat: one more slot per tier (Undead Legacy 2,2,3,3,4,5). Night vision goggles and helmet light: one slot (Undead Legacy 0). -->
+	<set xpath="/items/item[@name='armorSantaHatHelmet']//passive_effect[@name='ModSlots' and @operation='base_set' and @tier='1,2,3,4,5,6']/@value">3,3,4,4,5,6</set>
+	<set xpath="/items/item[@name='ulmArmorNightVision' or @name='ulmArmorHelmetLight']//passive_effect[@name='ModSlots' and @operation='base_set' and not(@tier)]/@value">1</set>
+
+	<!-- Backpacks and the 12 thermal clothing pieces (head, outfit, hands, feet; T1 to T3): two mod slots at every grade.
+	     Their old slot values are removed and one fixed value is added. The kswTwoSlots tag lets the DLL give
+	     items saved with fewer slots their second slot when they load. -->
+	<remove xpath="/items/item[starts-with(@name,'ulmBackpack') or property[@name='Tags' and contains(concat(',',@value,','),',armorBackpack,')] or contains(' clothingHeadT1 clothingOutfitT1 clothingHandsT1 clothingFeetT1 clothingHeadT2 clothingOutfitT2 clothingHandsT2 clothingFeetT2 clothingHeadT3 clothingOutfitT3 clothingHandsT3 clothingFeetT3 ', concat(' ', @name, ' '))]//passive_effect[@name='ModSlots']" />
+	<append xpath="/items/item[starts-with(@name,'ulmBackpack') or property[@name='Tags' and contains(concat(',',@value,','),',armorBackpack,')] or contains(' clothingHeadT1 clothingOutfitT1 clothingHandsT1 clothingFeetT1 clothingHeadT2 clothingOutfitT2 clothingHandsT2 clothingFeetT2 clothingHeadT3 clothingOutfitT3 clothingHandsT3 clothingFeetT3 ', concat(' ', @name, ' '))]">
+		<effect_group name="kswTwoSlots" tiered="false">
+			<passive_effect name="ModSlots" operation="base_set" value="2" />
+		</effect_group>
+	</append>
+	<append xpath="/items/item[starts-with(@name,'ulmBackpack') or property[@name='Tags' and contains(concat(',',@value,','),',armorBackpack,')] or contains(' clothingHeadT1 clothingOutfitT1 clothingHandsT1 clothingFeetT1 clothingHeadT2 clothingOutfitT2 clothingHandsT2 clothingFeetT2 clothingHeadT3 clothingOutfitT3 clothingHandsT3 clothingFeetT3 ', concat(' ', @name, ' '))]/property[@name='Tags']/@value">,kswTwoSlots</append>
+
+	<!-- Thermal clothing carries the Cooling Mesh and Insulated Liner (see item_modifiers.xml). -->
+	<append xpath="/items/item[contains(' clothingHeadT1 clothingOutfitT1 clothingHandsT1 clothingFeetT1 clothingHeadT2 clothingOutfitT2 clothingHandsT2 clothingFeetT2 clothingHeadT3 clothingOutfitT3 clothingHandsT3 clothingFeetT3 ', concat(' ', @name, ' '))]/property[@name='Tags']/@value">,kswThermalCarrier</append>
+
+	<!-- Starter class: class token and class coins -->
+	<append xpath="/items">
+
+		<!-- Class Token: only source is the starter bag. -->
+		<item name="kswClassToken">
+			<property name="CreativeMode" value="Dev"/>
+			<property name="Group" value="Resources"/>
+			<property name="CustomIcon" value="kswClassToken"/>
+			<property name="HoldType" value="45"/>
+			<property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+			<property name="Stacknumber" value="1"/>
+			<property name="Material" value="matIron"/>
+			<property name="Weight" value="0"/>
+			<property name="CarryWeight" value="1"/>
+			<property name="SellableToTrader" value="false"/>
+		</item>
+
+		<!-- Class Coins: use one to receive the class starter gear. Counts "a-b" are random between a and b. -->
+		<item name="kswClassCoinEnforcer">
+			<property name="Extends" value="questRewardBundleMaster"/>
+			<property name="CustomIcon" value="kswClassCoinEnforcer"/>
+			<property class="Action0">
+				<property name="Create_item" value="ulmMeleeKnucklesScrapKnuckles,gunShotgunT1DoubleBarrel,ammoShotgunShell,foodCanBeef,ulmDrinkPlasticBottleBoiledWater,medicalFirstAidBandage"/>
+				<property name="Create_item_count" value="1,1,32-128,2-5,2-5,2-5"/>
+			</property>
+		</item>
+
+		<item name="kswClassCoinSpecialist">
+			<property name="Extends" value="questRewardBundleMaster"/>
+			<property name="CustomIcon" value="kswClassCoinSpecialist"/>
+			<property class="Action0">
+				<property name="Create_item" value="meleeToolSalvageT1Wrench,ulmGunKineticMicroSmg,ulmAmmo10mmRoundST,foodCanBeef,ulmDrinkPlasticBottleBoiledWater,medicalFirstAidBandage"/>
+				<property name="Create_item_count" value="1,1,32-128,2-5,2-5,2-5"/>
+			</property>
+		</item>
+
+		<item name="kswClassCoinAssault">
+			<property name="Extends" value="questRewardBundleMaster"/>
+			<property name="CustomIcon" value="kswClassCoinAssault"/>
+			<property class="Action0">
+				<property name="Create_item" value="meleeWpnClubT1BaseballBat,gunMGT1AK47,ammo762mmBulletBall,foodCanBeef,ulmDrinkPlasticBottleBoiledWater,medicalFirstAidBandage"/>
+				<property name="Create_item_count" value="1,1,32-128,2-5,2-5,2-5"/>
+			</property>
+		</item>
+
+		<item name="kswClassCoinScout">
+			<property name="Extends" value="questRewardBundleMaster"/>
+			<property name="CustomIcon" value="kswClassCoinScout"/>
+			<property class="Action0">
+				<property name="Create_item" value="ulmMeleeSpearScrapIron,gunRifleT1HuntingRifle,ulmAmmo792mmRoundST,foodCanBeef,ulmDrinkPlasticBottleBoiledWater,medicalFirstAidBandage"/>
+				<property name="Create_item_count" value="1,1,32-128,2-5,2-5,2-5"/>
+			</property>
+		</item>
+
+		<item name="kswClassCoinRecon">
+			<property name="Extends" value="questRewardBundleMaster"/>
+			<property name="CustomIcon" value="kswClassCoinRecon"/>
+			<property class="Action0">
+				<property name="Create_item" value="meleeWpnBladeT3Machete,gunHandgunT1Pistol,ammo9mmBulletBall,foodCanBeef,ulmDrinkPlasticBottleBoiledWater,medicalFirstAidBandage"/>
+				<property name="Create_item_count" value="1,1,32-128,2-5,2-5,2-5"/>
+			</property>
+		</item>
+
+	</append>
+</KatalaSwiftwind>

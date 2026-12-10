@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- KatalaSwiftwind Undead Legacy QoL Expanded: settings. Edit, save and restart the game. true = on, false = off. -->
+<Settings>
+	<!-- Party member colours (name tags, map and compass markers) in the Dracula theme: purple first, then green, cyan, yellow, pink, orange, red, white.
+	     false = the game's own colours. -->
+	<PartyColors dracula="true" />
+
+	<!-- Features. true = on, false = off.
+	     UpgradesFromStorage, WireFromStorage, RechargeLightsFromStorage: use Undead Legacy's Broadcast Storage (containers set to broadcast, in crafting range).
+	     StashRadar: type an item name in the inventory search box and press Enter to mark the broadcasting containers in range that hold it.
+	     PriorityQueue: hold Shift when you start a craft, scrap or repair to put it at the front of the workstation queue.
+	     HonkToOpen: a vehicle's horn opens the doors you may open within 10 blocks; honk again to close them.
+	     CharacterPreview: the character window opens on your character preview (the 3D model) instead of the outline with core stats.
+	     QuickMove: Alt + mouse wheel over a slot moves items one at a time between the slot and your cursor; Ctrl+Alt moves ten; hover a slot and press a toolbelt key to swap with that toolbelt slot.
+	     BroadcastDefault: storage containers you place start with Broadcast Storage on (you can still switch it off per container).
+	     SelfAttributes: the Charismatic Nature +5 to all attributes node also applies to you (the other four Charismatic Nature buffs are in the Tweaks mod). -->
+	<Features
+		UpgradesFromStorage="true"
+		WireFromStorage="true"
+		RechargeLightsFromStorage="true"
+		StashRadar="true"
+		PriorityQueue="true"
+		HonkToOpen="true"
+		CharacterPreview="true"
+		QuickMove="true"
+		SelfAttributes="true"
+		BroadcastDefault="true" />
+</Settings>
