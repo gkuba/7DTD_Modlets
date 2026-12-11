@@ -23,8 +23,6 @@
 		Quality letters: H 1-10, G 11-20, F 21-30, E 31-40, D 41-50, C 51-60, B 61-70, A 71-80, S 81-90.
 		The night vision goggles and the helmet lamps keep their own charge: the goggles have no quality, and the helmet lamps already scale.
 	-->
-	<set xpath="/items/item[@name='meleeToolFlashlight02']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']/@value">500,1000</set>
-	<setattribute xpath="/items/item[@name='meleeToolFlashlight02']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']" name="tier">1,90</setattribute>
 	<set xpath="/items/item[@name='armorMinerHelmet']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']/@value">500,1000</set>
 	<setattribute xpath="/items/item[@name='armorMinerHelmet']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']" name="tier">1,90</setattribute>
 	<set xpath="/items/item[@name='meleeWpnBatonT2StunBaton']/effect_group/passive_effect[@name='ChargesMax'][@operation='base_set']/@value">50,100</set>

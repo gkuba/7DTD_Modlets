@@ -9,6 +9,14 @@
 	-->
 	<set xpath="//entity_class[@name='playerMale']//passive_effect[@name='CraftingBroadcastRange']/@value">15</set>
 
+	<!--
+		Player carry capacity: how much weight you can carry.
+		Undead Legacy default: 300. This mod: 500.
+		Vehicles count your carried weight as used cargo while you ride, so with +50% vehicle cargo the free space left is: bicycle 100, dirt bike and motorcycle 250, minibike 400 (see README).
+		playerFemale inherits playerMale, so this is set on playerMale only.
+	-->
+	<set xpath="//entity_class[@name='playerMale']//passive_effect[@name='CarryCapacity']/@value">500</set>
+
 	<!-- All craft times -50%. playerFemale inherits playerMale's effect groups, so add it to playerMale only (both would stack to -100%). -->
 	<append xpath="/entity_classes/entity_class[@name='playerMale']">
 		<effect_group name="KatalaSwiftwind Craft Time">
