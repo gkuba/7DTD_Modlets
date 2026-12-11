@@ -20,9 +20,9 @@ Each feature below can be turned off. XML tweaks: delete or comment out that par
 | Shared Research | DLL, server | `SharedResearch enabled="false"` in `Settings.xml` |
 | Clear Quest Fix | DLL, server | `<ClearQuestFix enabled="false" />` in `Settings.xml` |
 | Animal Hide carry weight 1.00 to 0.10 (forge weight unchanged) | XML | Delete the Animal Hide line in `Config/items.xml` |
-| Player carry capacity 300 to 500 | XML | Delete the carry capacity block in `Config/entityclasses.xml` |
+| Player weight limit +200 (300 to 500) | XML | Delete the `KatalaSwiftwind Carry Weight` block in `Config/entityclasses.xml` |
 
-- Player carry capacity: 300 to 500.
+- Player weight limit: +200 (300 to 500).
 - Vehicle cargo capacity: +50% for every vehicle.
 - Night vision goggles no longer reduce stealth.
 - Charge scales with quality for the flashlight, miner helmet and energy weapons.
@@ -119,7 +119,7 @@ Undead Legacy gives +0.5 max health and +0.5 max stamina per level, up to level 
 The five Charismatic Nature skill nodes only buff nearby allies and party members. This mod gives the health regeneration, damage, physical resistance and loot nodes to you as well. It adds one effect group per node to the player's always-on buff `buffStatusCheck01` in `ZZZ KatalaSwiftwind Undead Legacy Tweaks/Config/buffs.xml`, active while you have the node (setup after "UL Self-Buffs" by Wolfnacht, Nexus 13644). The +5 to all attributes node needs code, so it lives in QoL Expanded (`SelfAttributes` in its `Settings.xml`). To remove one, delete its `KatalaSwiftwind Charisma ... self` group.
 
 ## Player carry capacity
-Undead Legacy gives the player 300 carry capacity. This mod sets it to 500; change the `500` in `ZZZ KatalaSwiftwind Undead Legacy Tweaks/Config/entityclasses.xml` to use another value. Steroids still add +100 on top.
+This mod adds 200 to the player's weight limit (`StatWeightMax`), so a limit of 300 becomes 500. Change the `200` in the `KatalaSwiftwind Carry Weight` block of `ZZZ KatalaSwiftwind Undead Legacy Tweaks/Config/entityclasses.xml` to use another amount. Gear, perks and steroids add on top as before.
 
 While you ride, your carried weight counts as used space in the vehicle's cargo, so the vehicle's capacity has to stay above yours. Free space left with 500 carried and the +50% vehicle cargo below (base x 1.5 minus 500):
 
